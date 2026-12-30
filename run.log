@@ -1,0 +1,2 @@
+development {'clean': np.float64(-0.04733422823972037), 'block15': np.float64(0.3891103384254612), 'block25': np.float64(0.11451374477357727), 'scatter25': np.float64(-10.437101446002334), 'shifted_pdp': np.float64(0.3672964618540486)} NO-GO
+Runtime 1.016172393999966

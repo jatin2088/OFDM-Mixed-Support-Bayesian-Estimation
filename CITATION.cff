@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these research artifacts, please cite this repository and the associated article when published."
+title: "Evidence-Guided Mixed-Support Bayesian Channel Estimation for OFDM under Unknown Narrowband Interference"
+type: software
+authors:
+  - family-names: Gupta
+    given-names: Jatin
+  - family-names: Saini
+    given-names: Vandana
+  - family-names: Agarwal
+    given-names: Ambuj Kumar
+version: 1.0.0
+repository-code: "https://github.com/jatin2088/OFDM-Mixed-Support-Bayesian-Estimation"
+date-released: 2026-12-30

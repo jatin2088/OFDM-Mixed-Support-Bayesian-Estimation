@@ -1,0 +1,19 @@
+clean 0 hybrid -5.916 vs best -0.019
+clean 10 hybrid -13.655 vs best -0.016
+clean 20 hybrid -22.834 vs best -0.035
+block15 0 hybrid -4.815 vs best -0.035
+block15 10 hybrid -10.306 vs best -0.1
+block15 20 hybrid -17.474 vs best -0.124
+block25 0 hybrid -4.143 vs best -0.01
+block25 10 hybrid -8.61 vs best -0.029
+block25 20 hybrid -11.988 vs best -0.144
+scatter25 0 hybrid -5.414 vs best 0.077
+scatter25 10 hybrid -12.131 vs best 1.301
+scatter25 20 hybrid -20.267 vs best 7.698
+shifted_pdp 0 hybrid -3.303 vs best -0.048
+shifted_pdp 10 hybrid -8.582 vs best -0.089
+shifted_pdp 20 hybrid -16.141 vs best 0.054
+scatter4_25 0 hybrid 1.071 vs best -6.079
+scatter4_25 10 hybrid -4.137 vs best -4.875
+scatter4_25 20 hybrid -9.576 vs best -0.177
+MEANS {'clean': array([-0.02328757,  0.00756894, -0.00065964, -0.01865586]), 'block15': array([-0.08634504,  1.09584688, -0.08634504,  0.37123755]), 'block25': array([-0.0612327 ,  1.95637277, -0.0612327 ,  0.13644891]), 'scatter25': array([ 3.0250541 ,  3.0250541 , 13.72972784,  0.12689725]), 'shifted_pdp': array([-0.02800441,  0.48601355, -0.02800441,  0.4845269 ]), 'scatter4_25': array([-3.71012892, -3.71012892,  7.45938401,  0.15046495])} GATE False runtime 7.617384804000039

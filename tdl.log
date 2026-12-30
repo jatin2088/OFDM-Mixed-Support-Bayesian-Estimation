@@ -1,0 +1,31 @@
+cache 0.1 6.4
+A 10 clean NMSE -15.015 gain vs strongest old -0.043 BER 0.0543
+A 10 block4 NMSE -12.227 gain vs strongest old -0.025 BER 0.1364
+A 10 scatter5 NMSE -12.583 gain vs strongest old 0.275 BER 0.1723
+A 10 hetero4 NMSE -12.455 gain vs strongest old 0.11 BER 0.1404
+cache 0.01 4.19
+A 20 clean NMSE -23.18 gain vs strongest old -0.062 BER 0.0083
+A 20 block4 NMSE -18.163 gain vs strongest old -0.177 BER 0.0573
+A 20 scatter5 NMSE -17.053 gain vs strongest old 3.686 BER 0.0877
+A 20 hetero4 NMSE -19.13 gain vs strongest old 2.616 BER 0.0628
+cache 0.1 3.68
+B 10 clean NMSE -15.335 gain vs strongest old -0.011 BER 0.0517
+B 10 block4 NMSE -11.089 gain vs strongest old -0.116 BER 0.1538
+B 10 scatter5 NMSE -12.698 gain vs strongest old 0.666 BER 0.1718
+B 10 hetero4 NMSE -12.4 gain vs strongest old 0.267 BER 0.1407
+cache 0.01 4.01
+B 20 clean NMSE -23.967 gain vs strongest old -0.023 BER 0.0061
+B 20 block4 NMSE -18.585 gain vs strongest old -0.163 BER 0.0483
+B 20 scatter5 NMSE -17.462 gain vs strongest old 3.749 BER 0.0916
+B 20 hetero4 NMSE -20.172 gain vs strongest old 2.627 BER 0.0593
+cache 0.1 4.34
+C 10 clean NMSE -14.272 gain vs strongest old -0.024 BER 0.059
+C 10 block4 NMSE -12.265 gain vs strongest old -0.057 BER 0.1408
+C 10 scatter5 NMSE -13.394 gain vs strongest old 0.153 BER 0.1764
+C 10 hetero4 NMSE -12.825 gain vs strongest old 0.22 BER 0.1388
+cache 0.01 4.14
+C 20 clean NMSE -22.787 gain vs strongest old -0.018 BER 0.0084
+C 20 block4 NMSE -17.408 gain vs strongest old -0.287 BER 0.0526
+C 20 scatter5 NMSE -15.826 gain vs strongest old 2.943 BER 0.0918
+C 20 hetero4 NMSE -18.315 gain vs strongest old 1.483 BER 0.0697
+runtime 81.55918541400001

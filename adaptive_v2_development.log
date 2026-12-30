@@ -1,0 +1,28 @@
+cache 1.0 3.35
+clean 0 -5.705 vs original best -0.019
+block15 0 -4.975 vs original best -0.065
+block25 0 -4.404 vs original best -0.009
+scatter25 0 -5.172 vs original best -0.017
+scatter4_25 0 -4.476 vs original best -0.005
+scatter6_18 0 -4.078 vs original best 0.067
+hetero4 0 -4.9 vs original best 0.027
+shifted_pdp 0 -3.242 vs original best -0.025
+cache 0.1 3.15
+clean 10 -13.968 vs original best -0.057
+block15 10 -10.485 vs original best -0.129
+block25 10 -8.757 vs original best -0.105
+scatter25 10 -11.814 vs original best -0.085
+scatter4_25 10 -11.018 vs original best 1.755
+scatter6_18 10 -8.296 vs original best 1.858
+hetero4 10 -10.51 vs original best 1.146
+shifted_pdp 10 -8.594 vs original best -0.225
+cache 0.01 3.17
+clean 20 -23.275 vs original best -0.009
+block15 20 -17.495 vs original best -0.125
+block25 20 -12.002 vs original best -0.315
+scatter25 20 -20.189 vs original best -0.227
+scatter4_25 20 -16.166 vs original best 4.8
+scatter6_18 20 -13.159 vs original best 1.494
+hetero4 20 -17.265 vs original best 1.582
+shifted_pdp 20 -15.803 vs original best -0.176
+GAIN {'clean': -0.02808935723730303, 'block15': -0.10604732860592492, 'block25': -0.14258068309614055, 'scatter25': -0.10953121455397537, 'scatter4_25': 2.1833918276488906, 'scatter6_18': 1.1395394931387697, 'hetero4': 0.9185613028191068, 'shifted_pdp': -0.14174519304050115} global 1.6524155998130752 scatter4 6.161613513576447 clean -0.026748990475650086 GATE True runtime 51.011527505000004
